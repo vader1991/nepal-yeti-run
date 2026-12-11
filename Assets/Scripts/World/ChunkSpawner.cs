@@ -20,6 +20,7 @@ namespace NepalYetiRun.World
         [SerializeField] private int visibleChunks = 7;
         [SerializeField] private List<BiomeChunkSet> biomes = new List<BiomeChunkSet>();
         [SerializeField] private GameObject fallbackChunk;
+        [SerializeField] private float laneOffset = 2.2f;
 
         public void SetPlayer(Transform t) { player = t; }
 
